@@ -1,0 +1,27 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & build files
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Sensitive environment variables (API keys)
+.env
+.env.local
+
+# Generated outputs
+output/
+*.csv
+*.parquet
+*.md
+
+# Keep documentation intact while ignoring generated markdown files
+!README.md
+
+# VS Code settings
+.vscode/
